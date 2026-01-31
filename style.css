@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #dcb8c7;
+  text-align: center;
+  padding-top: 50px;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  margin: auto;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.buttons button {
+  font-size: 20px;
+  padding: 12px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#yesBtn {
+  background: #ff4d88;
+  color: white;
+}
+
+#noBtn {
+  background: #999;
+  color: white;
+}
+
+.sad-gif {
+  width: 200px;
+  margin-top: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+.flower {
+  font-size: 40px;
+  margin-top: 15px;
+}
